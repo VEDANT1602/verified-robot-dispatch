@@ -1,6 +1,6 @@
 # Two stations drawing from one ten-ticket batch
 
-Sending each station for a different product scored 0.475 under a common shuffled batch, against 0.175 for two empty dock visits. With separate queues, that same fetch plan fell to 0.155. The choice depends on how orders reach the stations.
+This is a teaching example with two stations and a finite, shuffled order batch. Sending each station for a different product scored 0.475 under a common shuffled batch, against 0.175 for two empty dock visits. With separate queues, that same fetch plan fell to 0.155. The choice depends on how orders reach the stations.
 
 | Plan chosen before tickets arrive | Worst expected utility, separate queues | Worst expected utility, shared batch |
 | --- | ---: | ---: |
@@ -12,7 +12,7 @@ The batch can contain one to nine A tickets. Enumerating its 90 ordered draws fo
 
 From the root, `python study/dispatch_note.py --check` enumerates the assignments and compares them with the saved scores without writing to disk. The root program is the earlier robot-route simulation.
 
-Teaching note by Vedant Thaker, Independent Researcher, Jeffersonville, Indiana, USA. Revised November 24, 2026. [Preparation record](study/PREPARATION.md)
+Teaching note by Vedant Thaker. [Edition history](study/PREPARATION.md) · [Technical-report catalog](https://github.com/VEDANT1602/research-library/blob/main/CATALOG.md)
 
 [Paper (PDF)](manuscript.pdf) · [Editable text](manuscript.md) · [Methods and study files](study/README.md) · [Manuscript history](study/VERSION.md)
 
